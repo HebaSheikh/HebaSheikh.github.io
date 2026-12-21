@@ -91,8 +91,16 @@
     background:linear-gradient(180deg,rgba(8,15,28,0) 0%,rgba(8,15,28,.85) 62%,var(--navy) 100%);
   }
   .hero-in{position:relative;z-index:1}
+  .avail{display:inline-flex;align-items:center;gap:9px;margin:0;padding:7px 11px 7px 10px;border:1px solid rgba(111,227,207,.34);background:rgba(111,227,207,.05);color:var(--accent);font-size:10px;letter-spacing:.18em;text-transform:uppercase;line-height:1;border-radius:2px}
+  .avail .dot{width:6px;height:6px;flex:none;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(111,227,207,.16);animation:beat 2.6s var(--ease) infinite}
+  @keyframes beat{0%,100%{box-shadow:0 0 0 3px rgba(111,227,207,.16)}50%{box-shadow:0 0 0 6px rgba(111,227,207,.04)}}
+  @media (prefers-reduced-motion:reduce){.avail .dot{animation:none}}
+  @media (max-width:759px){
+    .hero{padding-top:26px}
+    .hero-body{padding-bottom:18px}
+  }
   h1{
-    margin:clamp(18px,3.4vw,34px) 0 0;font-weight:800;letter-spacing:-.05em;line-height:.86;
+    margin:clamp(12px,2.2vw,20px) 0 0;font-weight:800;letter-spacing:-.05em;line-height:.86;
     font-size:clamp(3.5rem,19vw,10.6rem);
   }
   .hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
@@ -314,6 +322,7 @@
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap hero-in">
+      <p class="avail"><span class="dot" aria-hidden="true"></span>Available for remote work</p>
       <h1>
         <span class="line"><span>Heba</span></span>
         <span class="line"><span>ElSheikh</span></span>
