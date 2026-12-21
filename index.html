@@ -75,7 +75,9 @@
   .bar nav a:hover{color:var(--paper);border-color:var(--accent)}
   .bar-cv{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap}
   .bar-cv:hover{color:var(--accent)}
-  @media (min-width:760px){ .bar nav{display:block} .bar-cv{display:none} }
+  @media (min-width:760px){ .bar nav{display:block} }
+  @media (min-width:760px){ .bar nav a{margin-left:24px} .bar-cv{margin-left:28px;padding-bottom:3px;border-bottom:1px solid transparent} .bar-cv:hover{border-color:var(--accent)} }
+  .bar nav a.on{color:var(--paper);border-color:var(--accent)}
 
   /* ---------- hero ---------- */
   .hero{position:relative;padding:clamp(38px,7vw,74px) 0 0;overflow:hidden}
@@ -241,6 +243,50 @@
   .contact-links .lk{display:flex;align-items:center;gap:16px 28px;flex-wrap:wrap}
   .contact-links .btn{border:1px solid var(--accent);color:var(--accent);padding:14px 22px}
   .contact-links .btn:hover{background:var(--accent);color:var(--navy)}
+
+
+  /* ---------- work filters ---------- */
+  .filters{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 clamp(24px,3.4vw,36px);align-items:center}
+  .chip{
+    appearance:none;-webkit-appearance:none;background:transparent;border:1px solid var(--rule);color:var(--muted);
+    font:inherit;font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;line-height:1;
+    padding:10px 13px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;
+    transition:color .18s ease,border-color .18s ease,background .18s ease;
+  }
+  .chip i{font-style:normal;font-size:10px;letter-spacing:.02em;color:var(--muted);opacity:.65;transition:color .18s ease}
+  .chip:hover{color:var(--paper);border-color:rgba(244,241,234,.32)}
+  .chip[aria-pressed="true"]{color:var(--navy);background:var(--accent);border-color:var(--accent)}
+  .chip[aria-pressed="true"] i{color:var(--navy);opacity:.65}
+  .proj[hidden]{display:none}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* ---------- copy email ---------- */
+  .email-row{display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap}
+  .copy{
+    appearance:none;-webkit-appearance:none;background:transparent;border:1px solid var(--rule);color:var(--muted);
+    font:inherit;font-size:10px;letter-spacing:.15em;text-transform:uppercase;padding:9px 12px;cursor:pointer;
+    transition:color .18s ease,border-color .18s ease;
+  }
+  .copy:hover{color:var(--accent);border-color:var(--accent)}
+  .copy.done{color:var(--accent);border-color:var(--accent)}
+
+  /* ---------- mobile tab bar ---------- */
+  .tabbar{display:none}
+  @media (max-width:759px){
+    .tabbar{
+      display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:45;
+      background:rgba(8,15,28,.94);backdrop-filter:blur(12px);border-top:1px solid var(--rule);
+      padding:10px 6px calc(10px + env(safe-area-inset-bottom));
+    }
+    .tabbar a{
+      position:relative;text-align:center;font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;
+      color:var(--muted);text-decoration:none;padding:7px 2px;
+    }
+    .tabbar a.on{color:var(--accent)}
+    .tabbar a.on::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:16px;height:1px;background:var(--accent)}
+    body{padding-bottom:66px}
+    footer{padding-bottom:34px}
+  }
 
   /* ---------- footer ---------- */
   footer{border-top:1px solid var(--rule-soft);padding:26px 0 44px}
@@ -427,9 +473,17 @@
   <section class="sec" id="work">
     <div class="wrap">
       <div class="sec-head" data-r><h2>Selected work</h2><span class="tail" aria-hidden="true"></span></div>
+      <div class="filters" role="group" aria-label="Filter projects by discipline" data-r>
+        <button class="chip" type="button" data-f="all" aria-pressed="true">All<i>8</i></button>
+        <button class="chip" type="button" data-f="dotnet" aria-pressed="false">.NET &amp; C#<i>6</i></button>
+        <button class="chip" type="button" data-f="front" aria-pressed="false">Front-end<i>6</i></button>
+        <button class="chip" type="button" data-f="data" aria-pressed="false">Data &amp; reporting<i>3</i></button>
+        <button class="chip" type="button" data-f="rtl" aria-pressed="false">Arabic RTL<i>2</i></button>
+      </div>
+      <p class="sr" id="filterStatus" role="status" aria-live="polite">Showing all 8 projects.</p>
       <div class="grid">
 
-        <a class="proj feat w12" href="https://hebasheikh.github.io/ARMS/" data-r>
+        <a class="proj feat w12" href="https://hebasheikh.github.io/ARMS/" data-tags="dotnet front data" data-r>
           <figure>
             <img src="img/arms-1280.jpg" srcset="img/arms-640.jpg 640w, img/arms-1280.jpg 1280w" sizes="(min-width:900px) 660px, 92vw" width="1280" height="800" alt="ARMS dashboard: open jobs, active applications, hires in the last 90 days, average time to fill, and applications by stage." fetchpriority="high" decoding="async">
           </figure>
@@ -442,7 +496,7 @@
           </div>
         </a>
 
-        <a class="proj w7" href="https://hebasheikh.github.io/ecommerce-api/" data-r>
+        <a class="proj w7" href="https://hebasheikh.github.io/ecommerce-api/" data-tags="dotnet front" data-r>
           <figure>
             <img src="img/ecommerce-1280.jpg" srcset="img/ecommerce-640.jpg 640w, img/ecommerce-1280.jpg 1280w" sizes="(min-width:860px) 640px, 92vw" width="1280" height="800" alt="E-commerce storefront: category tiles and a grid of products with prices and ratings." loading="lazy" decoding="async">
           </figure>
@@ -454,7 +508,7 @@
           </div>
         </a>
 
-        <a class="proj w5" href="https://hebasheikh.github.io/financial-analytics/" data-r style="--d:.08s">
+        <a class="proj w5" href="https://hebasheikh.github.io/financial-analytics/" data-tags="dotnet front data" data-r style="--d:.08s">
           <figure>
             <img src="img/financial-1280.jpg" srcset="img/financial-640.jpg 640w, img/financial-1280.jpg 1280w" sizes="(min-width:860px) 440px, 92vw" width="1280" height="800" alt="Financial analytics dashboard: revenue, net profit, net margin, current ratio, cash and a twelve-month revenue chart." loading="lazy" decoding="async">
           </figure>
@@ -466,7 +520,7 @@
           </div>
         </a>
 
-        <a class="proj w5" href="https://hebasheikh.github.io/payroll-engine/" data-r>
+        <a class="proj w5" href="https://hebasheikh.github.io/payroll-engine/" data-tags="dotnet data" data-r>
           <figure>
             <img src="img/payroll-1280.jpg" srcset="img/payroll-640.jpg 640w, img/payroll-1280.jpg 1280w" sizes="(min-width:860px) 440px, 92vw" width="1280" height="800" alt="Payroll run: an attendance sheet beside month totals for gross pay, income tax, insurance and net pay." loading="lazy" decoding="async">
           </figure>
@@ -478,7 +532,7 @@
           </div>
         </a>
 
-        <a class="proj w7" href="https://github.com/HebaSheikh/digital-transformation" data-r style="--d:.08s">
+        <a class="proj w7" href="https://github.com/HebaSheikh/digital-transformation" data-tags="dotnet front" data-r style="--d:.08s">
           <div class="spec" role="img" aria-label="Diagram of the case study's target architecture: a React admin and Angular client, an API gateway, orders, users and notifier services, and an event bus.">
             <div>
               <div class="layer"><b>Presentation</b>React admin · Angular client</div>
@@ -503,7 +557,7 @@
           </div>
         </a>
 
-        <a class="proj w7" href="https://hebasheikh.github.io/ulfah-services/" data-r>
+        <a class="proj w7" href="https://hebasheikh.github.io/ulfah-services/" data-tags="front rtl" data-r>
           <figure>
             <img src="img/ulfah-1280.jpg" srcset="img/ulfah-640.jpg 640w, img/ulfah-1280.jpg 1280w" sizes="(min-width:860px) 640px, 92vw" width="1280" height="800" alt="أُلفة site: an Arabic right-to-left hero for a home air-conditioning and appliance maintenance company, with a photograph of a living room." loading="lazy" decoding="async">
           </figure>
@@ -516,7 +570,7 @@
           </div>
         </a>
 
-        <a class="proj w5" href="https://hebasheikh.github.io/sufra-kitchen/" data-r style="--d:.08s">
+        <a class="proj w5" href="https://hebasheikh.github.io/sufra-kitchen/" data-tags="front rtl" data-r style="--d:.08s">
           <figure>
             <img src="img/sufra-1280.jpg" srcset="img/sufra-640.jpg 640w, img/sufra-1280.jpg 1280w" sizes="(min-width:860px) 440px, 92vw" width="1280" height="800" alt="سُفرة site: an Arabic right-to-left food ordering page for a home kitchen, with dishes and prices." loading="lazy" decoding="async">
           </figure>
@@ -529,7 +583,7 @@
           </div>
         </a>
 
-        <div class="proj plain w12" data-r>
+        <div class="proj plain w12" data-r data-tags="dotnet">
           <div class="proj-meta">
             <h3>Tharaa-API</h3>
             <p class="sub">E-commerce backend API</p>
@@ -568,7 +622,10 @@
     <div class="wrap">
       <h2 data-r>Let's talk</h2>
       <p class="sub" data-r style="--d:.06s">For recruitment, HR operations, administration, accounting and reporting work, or anything .NET.</p>
-      <a class="email" href="mailto:hebaelsheikh32@gmail.com" data-r style="--d:.1s">hebaelsheikh32@gmail.com</a>
+      <div class="email-row" data-r style="--d:.1s">
+        <a class="email" href="mailto:hebaelsheikh32@gmail.com">hebaelsheikh32@gmail.com</a>
+        <button class="copy" type="button" id="copyEmail" aria-label="Copy email address to clipboard">Copy email</button>
+      </div>
       <div class="contact-links" data-r style="--d:.14s">
         <a class="btn" href="/cv/Heba_Elsheikh_CV_General.pdf" download>
           <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v8m0 0 3-3m-3 3L5 7M2.5 12.5h11"/></svg>
@@ -582,6 +639,13 @@
     </div>
   </section>
 </main>
+
+<nav class="tabbar" aria-label="Sections">
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#work">Work</a>
+  <a href="#contact">Contact</a>
+</nav>
 
 <footer>
   <div class="wrap foot">
@@ -600,6 +664,90 @@
     });
   }, {rootMargin:'0px 0px -6% 0px', threshold:0.06});
   els.forEach(function(e){ io.observe(e); });
+})();
+
+/* project filters */
+(function(){
+  var chips = [].slice.call(document.querySelectorAll('.chip'));
+  var projs = [].slice.call(document.querySelectorAll('#work .proj'));
+  var status = document.getElementById('filterStatus');
+  if(!chips.length || !projs.length) return;
+  function apply(f){
+    var shown = 0;
+    projs.forEach(function(p){
+      var tags = (p.getAttribute('data-tags') || '').split(/\s+/);
+      var show = (f === 'all') || tags.indexOf(f) > -1;
+      p.hidden = !show;
+      if(show){
+        shown++;
+        if(f !== 'all') p.classList.add('in');
+      }
+    });
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-f') === f ? 'true' : 'false'); });
+    if(status) status.textContent = 'Showing ' + shown + ' of ' + projs.length + ' projects.';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){ apply(c.getAttribute('data-f')); });
+  });
+})();
+
+/* copy email */
+(function(){
+  var btn = document.getElementById('copyEmail');
+  if(!btn) return;
+  var addr = 'hebaelsheikh32@gmail.com';
+  function done(){
+    btn.textContent = 'Copied';
+    btn.classList.add('done');
+    setTimeout(function(){ btn.textContent = 'Copy email'; btn.classList.remove('done'); }, 1900);
+  }
+  btn.addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(addr).then(done, fallback);
+    } else { fallback(); }
+  });
+  function fallback(){
+    var t = document.createElement('textarea');
+    t.value = addr; t.setAttribute('readonly','');
+    t.style.position = 'absolute'; t.style.left = '-9999px';
+    document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); done(); } catch(e){}
+    document.body.removeChild(t);
+  }
+})();
+
+/* active section in the top nav */
+(function(){
+  var nav = document.querySelector('.bar nav');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = [].slice.call(nav.querySelectorAll('a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      var i = secs.indexOf(en.target);
+      if(i < 0) return;
+      links.forEach(function(l, j){ l.classList.toggle('on', j === i); });
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){ if(s) io.observe(s); });
+})();
+
+/* mobile tab bar active section */
+(function(){
+  var bar = document.querySelector('.tabbar');
+  if(!bar || !('IntersectionObserver' in window)) return;
+  var links = [].slice.call(bar.querySelectorAll('a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      var i = secs.indexOf(en.target);
+      if(i < 0) return;
+      links.forEach(function(l, j){ l.classList.toggle('on', j === i); });
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){ if(s) io.observe(s); });
 })();
 </script>
 </body>
