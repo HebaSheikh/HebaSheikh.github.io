@@ -3,67 +3,438 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heba ElSheikh — projects and work samples</title>
-<meta name="description" content="A directory of the projects and work samples published by Heba ElSheikh.">
+<title>Heba ElSheikh | Business Solutions Professional</title>
+<meta name="description" content="Heba ElSheikh: recruitment and HR operations, administration and coordination, accounting and reporting, and .NET and SQL Server work. Experience, selected projects and CV.">
+<meta name="author" content="Heba ElSheikh">
+<meta name="theme-color" content="#0a1322">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Heba ElSheikh | Business Solutions Professional">
+<meta property="og:description" content="Recruitment and HR operations, administration and coordination, accounting and reporting, and .NET and SQL Server work.">
+<meta property="og:url" content="https://hebasheikh.github.io/">
+<link rel="canonical" href="https://hebasheikh.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a1322'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%236fe3cf' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
 <style>
   :root{
-    --bg:#0f1115; --card:#171a21; --line:#252a34; --ink:#e8eaf0; --muted:#9aa3b2;
-    --accent:#5eead4;
+    --navy:#0a1322;
+    --paper:#f4f1ea;
+    --dim:#c3cad6;
+    --muted:#9ca8ba;
+    --accent:#6fe3cf;
+    --rule:rgba(244,241,234,.15);
+    --rule-soft:rgba(244,241,234,.08);
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
   }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   body{
-    margin:0; background:var(--bg); color:var(--ink);
-    font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-    padding:clamp(24px,6vw,64px) clamp(18px,5vw,40px) 80px;
+    margin:0;background:var(--navy);color:var(--paper);
+    font-family:var(--sans);font-size:17px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
   }
-  main{max-width:720px;margin:0 auto}
-  h1{font-size:clamp(28px,6vw,40px);line-height:1.15;margin:0 0 8px;letter-spacing:-.02em}
-  .lede{color:var(--muted);margin:0 0 40px;max-width:56ch}
-  h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:600;margin:40px 0 14px}
-  ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-  li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:border-color .18s ease,transform .18s ease}
-  li:hover{border-color:#3a4250;transform:translateY(-1px)}
-  a{color:inherit;text-decoration:none}
-  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
-  .name{font-weight:600;display:block;margin-bottom:2px}
-  .name .arrow{color:var(--accent);opacity:0;transition:opacity .18s ease;margin-left:6px}
-  li:hover .name .arrow,a:focus-visible .name .arrow{opacity:1}
-  .desc{color:var(--muted);font-size:14.5px;display:block}
-  .tag{display:inline-block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid #21423d;background:#10221f;border-radius:999px;padding:2px 9px;margin-bottom:10px}
-  footer{margin-top:48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:20px}
-  footer a{color:var(--accent)}
-  @media (prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important}}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:var(--navy);padding:10px 16px;font-size:14px;z-index:50}
+  .skip:focus{left:0}
+  .wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 clamp(20px,5vw,52px)}
+
+  /* ---------- top bar ---------- */
+  .bar{border-bottom:1px solid var(--rule-soft)}
+  .bar-in{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:18px 0}
+  .mark{font-size:15px;font-weight:700;letter-spacing:.01em;text-decoration:none;white-space:nowrap}
+  .mark span{color:var(--accent)}
+  .bar nav{display:none}
+  .bar nav a{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-left:26px}
+  .bar nav a:hover{color:var(--paper)}
+  .bar-cv{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap}
+  .bar-cv:hover{color:var(--accent)}
+  @media (min-width:720px){
+    .bar nav{display:block}
+    .bar-cv{display:none}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:clamp(44px,9vw,92px) 0 clamp(48px,7vw,84px)}
+  .eyebrow{margin:0 0 26px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+  h1{
+    margin:0;font-size:clamp(2.85rem,12.6vw,7.6rem);line-height:.9;font-weight:800;
+    letter-spacing:-.045em;
+  }
+  .hero-grid{display:grid;gap:34px}
+  .hero-side{padding-top:4px}
+  .role{
+    margin:0 0 22px;padding-left:16px;border-left:2px solid var(--accent);
+    font-size:clamp(1rem,2.5vw,1.16rem);line-height:1.5;letter-spacing:-.005em;
+  }
+  .role b{font-weight:600}
+  .role span::before{content:"·";color:var(--accent);margin-right:.42em}
+  .lede{margin:0 0 30px;color:var(--dim);font-size:15.5px;line-height:1.7;max-width:46ch}
+  .actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;padding:13px 20px;
+    border:1px solid var(--accent);color:var(--accent);background:transparent;
+    font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;
+    transition:background .18s ease,color .18s ease;
+  }
+  .btn:hover{background:var(--accent);color:var(--navy)}
+  .btn svg{width:13px;height:13px;flex:none}
+  .quiet{
+    font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--paper);
+    text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:4px;
+  }
+  .quiet:hover{border-color:var(--accent);color:var(--accent)}
+  @media (min-width:900px){
+    .hero-grid{grid-template-columns:1.32fr .82fr;gap:60px;align-items:end}
+    h1{font-size:clamp(4rem,7.6vw,7.6rem)}
+  }
+
+  /* ---------- section frame ---------- */
+  .sec{padding:clamp(50px,7vw,84px) 0;border-top:1px solid var(--rule)}
+  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:clamp(26px,4vw,42px)}
+  .num{font-size:11.5px;letter-spacing:.16em;color:var(--accent);font-variant-numeric:tabular-nums;flex:none}
+  h2{margin:0;font-size:clamp(1.5rem,4vw,2.15rem);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+  .sec-head .tail{flex:1;height:1px;background:var(--rule);align-self:center;margin-top:2px}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;gap:40px}
+  .about-text p{margin:0 0 20px;max-width:52ch}
+  .about-text p:first-child{
+    font-family:var(--serif);font-size:clamp(1.28rem,3.1vw,1.72rem);line-height:1.42;
+    letter-spacing:-.012em;max-width:34ch;
+  }
+  .about-text p + p{font-size:15.5px;line-height:1.72;color:var(--dim)}
+  .about-text p:last-child{margin-bottom:0}
+  .rail{border-top:1px solid var(--rule);padding-top:24px}
+  .fact{margin-bottom:26px}
+  .fact:last-child{margin-bottom:0}
+  .fact h3{margin:0 0 10px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .fact p{margin:0 0 8px;font-size:14.5px;line-height:1.6;color:var(--dim)}
+  .fact ul{margin:0;padding:0;list-style:none}
+  .fact li{font-size:14.5px;line-height:1.6;color:var(--dim);display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--rule-soft);padding:7px 0}
+  .fact li span:last-child{color:var(--muted);text-align:right}
+  @media (min-width:900px){
+    .about-grid{grid-template-columns:1.45fr .85fr;gap:64px}
+  }
+
+  /* ---------- experience ---------- */
+  .xp{border-top:1px solid var(--rule)}
+  .xp-row{display:grid;gap:8px;padding:24px 0;border-bottom:1px solid var(--rule)}
+  .xp-when{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-variant-numeric:tabular-nums}
+  .xp-role{margin:0;font-size:clamp(1.06rem,2.3vw,1.22rem);font-weight:700;letter-spacing:-.015em;line-height:1.3}
+  .xp-org{margin:4px 0 12px;font-size:13.5px;color:var(--muted)}
+  .xp ul{margin:0;padding:0;list-style:none}
+  .xp li{position:relative;padding-left:20px;margin-bottom:7px;font-size:15px;line-height:1.6;color:var(--dim);max-width:62ch}
+  .xp li::before{content:"";position:absolute;left:0;top:.72em;width:9px;height:1px;background:var(--accent)}
+  @media (min-width:760px){
+    .xp-row{grid-template-columns:168px 1fr;gap:40px;padding:28px 0}
+    .xp-when{padding-top:5px}
+  }
+
+  /* ---------- work ---------- */
+  .work{border-top:1px solid var(--rule)}
+  .item{display:block;padding:26px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+  .item .n{display:block;font-size:11.5px;letter-spacing:.14em;color:var(--accent);font-variant-numeric:tabular-nums;margin-bottom:9px}
+  .item .name{margin:0;font-size:clamp(1.14rem,4.6vw,1.34rem);font-weight:700;letter-spacing:-.018em;line-height:1.22}
+  .item .sub{margin:3px 0 0;font-size:14.5px;color:var(--dim)}
+  .item .stack{margin:8px 0 0;font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+  .item .desc{margin:12px 0 0;font-size:14.5px;line-height:1.6;color:var(--dim);max-width:56ch}
+  .item .go{margin-top:12px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:7px}
+  .item .go::after{content:"↗";font-size:13px;letter-spacing:0}
+  a.item:hover .name{color:var(--accent)}
+  a.item:hover .go{text-decoration:underline;text-underline-offset:4px}
+  .item.plain .go{color:var(--muted)}
+  .item.plain .go::after{content:""}
+  @media (min-width:820px){
+    .item{display:grid;grid-template-columns:52px 1.1fr 1fr;gap:0 36px;align-items:start;padding:30px 0}
+    .item .n{margin:0;padding-top:7px}
+    .item .desc{margin:0}
+    .item .go{margin-top:14px}
+  }
+  .note{margin:26px 0 0;font-size:13px;line-height:1.6;color:var(--muted);max-width:60ch}
+
+  /* ---------- capabilities ---------- */
+  .caps{display:grid;gap:32px}
+  .cap h3{margin:0 0 12px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+  .cap p{margin:0;font-size:14.5px;line-height:1.7;color:var(--dim)}
+  @media (min-width:820px){.caps{grid-template-columns:repeat(3,1fr);gap:44px}}
+
+  /* ---------- contact ---------- */
+  .contact{padding:clamp(56px,8vw,96px) 0 clamp(48px,6vw,72px);border-top:1px solid var(--rule)}
+  .contact h2{font-size:clamp(1.9rem,6vw,3.2rem);letter-spacing:-.04em;line-height:1.02;margin:0 0 8px}
+  .contact .sub{margin:0 0 34px;color:var(--muted);font-size:15px}
+  .email{
+    display:inline-block;font-size:clamp(1.16rem,4.4vw,2.15rem);font-weight:700;letter-spacing:-.03em;
+    text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:6px;overflow-wrap:anywhere;
+  }
+  .email:hover{color:var(--accent)}
+  .contact-links{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:38px}
+  .contact-links a{font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--paper);border-bottom:1px solid var(--rule);padding-bottom:4px}
+  .contact-links a:hover{color:var(--accent);border-color:var(--accent)}
+  .contact-links .btn{border:1px solid var(--accent);color:var(--accent);padding:13px 20px}
+  .contact-links .btn:hover{background:var(--accent);color:var(--navy)}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--rule-soft);padding:26px 0 40px}
+  .foot{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:12px;letter-spacing:.06em;color:var(--muted)}
+  .foot a{color:var(--muted);text-decoration:none}
+  .foot a:hover{color:var(--accent)}
 </style>
 </head>
 <body>
-<main>
-  <h1>Heba ElSheikh</h1>
-  <p class="lede">.NET developer building practice projects in C#, ASP.NET Core and SQL Server, with a business-solutions background; this page is a directory of the projects and work samples published here.</p>
+<a class="skip" href="#main">Skip to content</a>
 
-  <h2>Applications</h2>
-  <ul>
-    <li><a href="https://hebasheikh.github.io/ARMS/"><span class="name">ARMS — recruitment pipeline<span class="arrow">↗</span></span><span class="desc">Recruitment pipeline, funnel conversion, time-to-fill and hiring analytics. Live demo.</span></a></li>
-    <li><a href="https://hebasheikh.github.io/ecommerce-api/"><span class="name">E-commerce API and storefront<span class="arrow">↗</span></span><span class="desc">.NET 8 REST API with a React storefront and admin dashboard, running on an in-browser mock of the API. Payments are simulated.</span></a></li>
-    <li><a href="https://hebasheikh.github.io/financial-analytics/"><span class="name">Financial analytics<span class="arrow">↗</span></span><span class="desc">Ratio engine, 12-month cash-flow forecast and an investment-readiness score, as a Blazor WebAssembly demo over sample data.</span></a></li>
-    <li><a href="https://hebasheikh.github.io/payroll-engine/"><span class="name">Payroll engine<span class="arrow">↗</span></span><span class="desc">Contracts and attendance in, payslips out: overtime, absence, insurance and progressive tax worked line by line. Blazor demo.</span></a></li>
-  </ul>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="#top">Heba ElSheikh<span>.</span></a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="bar-cv" href="/cv/Heba_Elsheikh_CV_General.pdf" download>CV (PDF) ↓</a>
+  </div>
+</header>
 
-  <h2>Code and case studies</h2>
-  <ul>
-    <li><span class="name">Tharaa-API</span><span class="desc">A clean-architecture practice API for an e-commerce backend: layers, DTOs, JWT, Swagger. Private repository: the link is available on request.</span></li>
-    <li><a href="https://github.com/HebaSheikh/digital-transformation"><span class="name">Digital transformation case study<span class="arrow">↗</span></span><span class="desc">A written architecture case study: microservices, an event bus and BPMN 2.0 process design.</span></a></li>
-  </ul>
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <h1>Heba<br>ElSheikh</h1>
+      <div class="hero-side">
+        <p class="role"><b>Business Solutions Professional</b> <span>.NET, SQL Server, reporting</span> <span>Accounting, recruitment, operations</span></p>
+        <p class="lede">7+ years of combined professional experience across recruitment and HR operations, administration and coordination, customer service and accounting, about five of them in accounting from 2013 to 2018. Currently HR manager for a business unit at Mosla Pioneers, and a full-stack .NET trainee with the Digital Egypt Pioneers Initiative.</p>
+        <div class="actions">
+          <a class="btn" href="/cv/Heba_Elsheikh_CV_General.pdf" download>
+            <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v8m0 0 3-3m-3 3L5 7M2.5 12.5h11"/></svg>
+            Download CV
+          </a>
+          <a class="quiet" href="#work">Selected work</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <h2>Front-end work samples</h2>
-  <ul>
-    <li><a href="https://hebasheikh.github.io/ulfah-services/"><span class="tag">Work sample</span><span class="name">أُلفة — service business site<span class="arrow">↗</span></span><span class="desc">An Arabic (RTL) multi-page site for a fictional Riyadh AC and appliance maintenance company. Invented brand and copy; a demonstration site, not a real client.</span></a></li>
-    <li><a href="https://hebasheikh.github.io/sufra-kitchen/"><span class="tag">Work sample</span><span class="name">سُفرة — food ordering page<span class="arrow">↗</span></span><span class="desc">An Arabic (RTL) single-page ordering experience for a fictional Cairo home kitchen. Invented brand and copy; a demonstration site, not a real client.</span></a></li>
-  </ul>
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">01</span><h2>About</h2><span class="tail" aria-hidden="true"></span></div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I work where business operations meet systems: recruitment and HR operations, administration and coordination, accounting and reporting, and software in C# and SQL Server.</p>
+          <p>The accounting years came first, about five of them between 2013 and 2018, and they set the habit: exact records, reconciliations and reports prepared so someone else can check them line by line. That is what I carry into recruitment operations now: hiring records, KPI trackers and HR documentation kept accurate in Excel and in the applicant tracking system, with interviews and client calls coordinated across time zones.</p>
+          <p>I work in Arabic and English and translate business documents between the two. I have completed a full-stack .NET training programme with the Digital Egypt Pioneers Initiative, and I build practice projects in C#, ASP.NET Core and SQL Server; they are listed below with their demos.</p>
+        </div>
+        <aside class="rail">
+          <div class="fact">
+            <h3>Currently</h3>
+            <p>Business unit HR manager at Mosla Pioneers, freelance and remote, since May 2025.</p>
+            <p>Full-stack .NET trainee, Digital Egypt Pioneers Initiative, Nov 2025 to Jul 2026.</p>
+            <p>Master's in economics, thesis in progress, Qena University.</p>
+          </div>
+          <div class="fact">
+            <h3>Education</h3>
+            <ul>
+              <li><span>Master's, Economics</span><span>Thesis in progress</span></li>
+              <li><span>Pre-Master's, Economics</span><span>2022 – 2024</span></li>
+              <li><span>PG Diploma, Economics</span><span>2019 – 2021</span></li>
+              <li><span>B.Com, Accounting and Finance</span><span>2018</span></li>
+            </ul>
+          </div>
+          <div class="fact">
+            <h3>Languages</h3>
+            <ul>
+              <li><span>Arabic</span><span>Native</span></li>
+              <li><span>English</span><span>Full professional</span></li>
+              <li><span>French</span><span>Limited working</span></li>
+              <li><span>German</span><span>Elementary</span></li>
+            </ul>
+          </div>
+          <div class="fact">
+            <h3>Working</h3>
+            <p>Remote across time zones.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
 
-  <footer>
-    Source and more projects: <a href="https://github.com/HebaSheikh">github.com/HebaSheikh</a>
-  </footer>
+  <section class="sec" id="experience">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">02</span><h2>Experience</h2><span class="tail" aria-hidden="true"></span></div>
+      <div class="xp">
+        <article class="xp-row">
+          <div class="xp-when">May 2025 – Present</div>
+          <div>
+            <h3 class="xp-role">Business Unit Human Resources Manager</h3>
+            <p class="xp-org">Mosla Pioneers · freelance, remote</p>
+            <ul>
+              <li>Run recruitment for a business unit and manage 12+ recruiters, from sourcing and CV screening through interview scheduling to placement.</li>
+              <li>Improved placement efficiency by 35% and cut time-to-fill by 25%; manage client accounts across 50+ relationships with 40% year-on-year revenue growth.</li>
+              <li>Keep hiring records, KPI trackers and HR documentation accurate in Excel and the ATS; ATS-driven workflows cut administrative tasks by 20%.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="xp-row">
+          <div class="xp-when">Dec 2024 – May 2025</div>
+          <div>
+            <h3 class="xp-role">Technical Recruitment Team Leader</h3>
+            <p class="xp-org">Mosla Pioneers · freelance, remote</p>
+            <ul>
+              <li>Led recruiters on technical and sales roles, allocating requisitions and reviewing screening quality.</li>
+              <li>Scaled engineering and sales teams by over 100 hires in 12 months with a 92% first-year retention rate, and reduced average time-to-hire by 35%.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="xp-row">
+          <div class="xp-when">Sep 2024 – Dec 2024</div>
+          <div>
+            <h3 class="xp-role">Freelance Recruiter</h3>
+            <p class="xp-org">Mosla Pioneers · freelance, remote</p>
+            <ul>
+              <li>Secured a 38% candidate response rate for passive technical talent, against a 20% industry benchmark.</li>
+              <li>Cut time-to-fill for critical engineering roles by 15 days with a pre-vetted pipeline; Boolean search strings increased qualified lead generation by 25%.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="xp-row">
+          <div class="xp-when">Mar 2024 – Nov 2024</div>
+          <div>
+            <h3 class="xp-role">Customer Service Representative</h3>
+            <p class="xp-org">Xceed · full-time, Qena, Egypt</p>
+            <ul>
+              <li>Kept a 95% average quality score and 90% first-call resolution, with 99.9% accuracy in CRM data entry.</li>
+              <li>Resolved billing and connectivity issues for 50+ subscribers daily.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="xp-row">
+          <div class="xp-when">2021 – 2024</div>
+          <div>
+            <h3 class="xp-role">Freelance Digital Marketer</h3>
+            <p class="xp-org">Self-employed · remote</p>
+            <ul>
+              <li>SEO keyword research, page titles and content briefs, social scheduling and email campaigns for small business clients, reported in Excel.</li>
+              <li>Agreed scope, deliverables and timelines with each client directly; client data kept confidential.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="xp-row">
+          <div class="xp-when">Sep 2013 – Sep 2018</div>
+          <div>
+            <h3 class="xp-role">Financial Accountant</h3>
+            <p class="xp-org">CGAA · part-time, remote</p>
+            <ul>
+              <li>Led the end-to-end implementation of a new ERP accounting system, migrating five years of legacy data and improving departmental reporting efficiency by 35%.</li>
+              <li>Maintained a 99.8% accuracy rate in ledger reconciliations and financial reporting across five consecutive annual external audits.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="xp-row">
+          <div class="xp-when">Nov 2025 – Jul 2026</div>
+          <div>
+            <h3 class="xp-role">Full Stack .NET Developer (Trainee)</h3>
+            <p class="xp-org">Digital Egypt Pioneers Initiative (DEPI) · internship, remote</p>
+            <ul>
+              <li>C# and object-oriented programming, SQL Server, ASP.NET Core MVC and .NET Core Web APIs.</li>
+              <li>Git and GitHub, Docker basics, functional documentation and unit testing; the stack applied in a team capstone project.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">03</span><h2>Selected work</h2><span class="tail" aria-hidden="true"></span></div>
+      <div class="work">
+        <a class="item" href="https://hebasheikh.github.io/ARMS/">
+          <span class="n">01</span>
+          <div><h3 class="name">ARMS</h3><p class="sub">Recruitment pipeline</p><p class="stack">ASP.NET Core · Angular</p></div>
+          <div><p class="desc">Pipeline, funnel conversion, time-to-fill and GDPR retention for an invented agency, with the numbers worked out by the ARMS C# API.</p><span class="go">Live demo</span></div>
+        </a>
+        <a class="item" href="https://hebasheikh.github.io/ecommerce-api/">
+          <span class="n">02</span>
+          <div><h3 class="name">E-commerce API and storefront</h3><p class="stack">.NET 8 · React</p></div>
+          <div><p class="desc">Catalogue, cart, coupons, checkout, order tracking and admin charts, running on an in-browser mock of the .NET API. Simulated payments, fictional data.</p><span class="go">Live demo</span></div>
+        </a>
+        <a class="item" href="https://hebasheikh.github.io/financial-analytics/">
+          <span class="n">03</span>
+          <div><h3 class="name">Financial analytics</h3><p class="stack">ASP.NET Core · React</p></div>
+          <div><p class="desc">Ratios with their formulas, a twelve-month cash-flow forecast and an investment-readiness score, over two years of sample monthly books.</p><span class="go">Live demo</span></div>
+        </a>
+        <a class="item" href="https://hebasheikh.github.io/payroll-engine/">
+          <span class="n">04</span>
+          <div><h3 class="name">Payroll engine</h3><p class="stack">C# · Blazor WebAssembly</p></div>
+          <div><p class="desc">Contracts and attendance in, payslips out: overtime, absence, insurance and progressive tax worked line by line on sample data.</p><span class="go">Live demo</span></div>
+        </a>
+        <a class="item" href="https://github.com/HebaSheikh/digital-transformation">
+          <span class="n">05</span>
+          <div><h3 class="name">Digital transformation case study</h3><p class="stack">Architecture write-up</p></div>
+          <div><p class="desc">A written case study: microservices, an event bus and BPMN 2.0 process design. A design exercise, not client work.</p><span class="go">Case study</span></div>
+        </a>
+        <a class="item" href="https://hebasheikh.github.io/ulfah-services/">
+          <span class="n">06</span>
+          <div><h3 class="name"><span lang="ar" dir="rtl">أُلفة</span></h3><p class="sub">Service business site</p><p class="stack">HTML · CSS · JavaScript</p></div>
+          <div><p class="desc">An Arabic (RTL) multi-page site with booking for a fictional Riyadh AC and appliance maintenance company. Invented brand and copy, a demonstration site, not a real client.</p><span class="go">Live demo</span></div>
+        </a>
+        <a class="item" href="https://hebasheikh.github.io/sufra-kitchen/">
+          <span class="n">07</span>
+          <div><h3 class="name"><span lang="ar" dir="rtl">سُفرة</span></h3><p class="sub">Food ordering page</p><p class="stack">HTML · CSS · JavaScript</p></div>
+          <div><p class="desc">An Arabic (RTL) ordering experience for a fictional Cairo home kitchen, with a working cart and minimum order. Invented brand and copy, a demonstration site, not a real client.</p><span class="go">Live demo</span></div>
+        </a>
+        <div class="item plain">
+          <span class="n">08</span>
+          <div><h3 class="name">Tharaa-API</h3><p class="sub">E-commerce backend API</p><p class="stack">ASP.NET Core · clean architecture</p></div>
+          <div><p class="desc">A practice API for an e-commerce backend: layers, DTOs, JWT, Swagger. Private repository, available on request.</p><span class="go">On request</span></div>
+        </div>
+      </div>
+      <p class="note">All demos run on sample or invented data and simulate anything that would cost money. Nothing is a real client engagement.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="capabilities">
+    <div class="wrap">
+      <div class="sec-head"><span class="num">04</span><h2>What I work with</h2><span class="tail" aria-hidden="true"></span></div>
+      <div class="caps">
+        <div class="cap">
+          <h3>Recruitment and HR</h3>
+          <p>Full-cycle recruiting, sourcing and Boolean search, CV screening, interview scheduling, offer and placement, ATS workflows, HR documentation, onboarding coordination, hiring records and KPI tracking.</p>
+        </div>
+        <div class="cap">
+          <h3>Accounting and reporting</h3>
+          <p>Bookkeeping, invoices and receipts, ledger reconciliations, financial statements, budgeting and forecasting, business and financial reporting, Excel with formulas, tables, data cleanup and dashboards.</p>
+        </div>
+        <div class="cap">
+          <h3>.NET and data</h3>
+          <p>C#, ASP.NET Core, SQL Server, Entity Framework Core, REST APIs, Git. Administration and coordination: records and document control, reporting cycles, email and calendar management.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Let's talk</h2>
+      <p class="sub">For recruitment, HR operations, administration, accounting and reporting work, or anything .NET.</p>
+      <a class="email" href="mailto:hebaelsheikh32@gmail.com">hebaelsheikh32@gmail.com</a>
+      <div class="contact-links">
+        <a class="btn" href="/cv/Heba_Elsheikh_CV_General.pdf" download>
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v8m0 0 3-3m-3 3L5 7M2.5 12.5h11"/></svg>
+          Download CV (PDF)
+        </a>
+        <a href="https://www.linkedin.com/in/hebaelsheikh">LinkedIn</a>
+        <a href="https://github.com/HebaSheikh">GitHub</a>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Heba ElSheikh</span>
+    <span>Plain HTML and CSS · hosted on GitHub Pages</span>
+  </div>
+</footer>
 </body>
 </html>
