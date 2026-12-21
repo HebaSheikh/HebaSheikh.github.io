@@ -78,11 +78,8 @@
     background:linear-gradient(180deg,rgba(8,15,28,0) 0%,rgba(8,15,28,.85) 62%,var(--navy) 100%);
   }
   .hero-in{position:relative;z-index:1}
-  .hero-top{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:clamp(22px,4vw,40px)}
-  .hero-top .lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
-  .hero-top .rt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
   h1{
-    margin:0;font-weight:800;letter-spacing:-.05em;line-height:.86;
+    margin:clamp(18px,3.4vw,34px) 0 0;font-weight:800;letter-spacing:-.05em;line-height:.86;
     font-size:clamp(3.5rem,19vw,10.6rem);
   }
   .hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
@@ -110,12 +107,10 @@
   .btn svg{width:13px;height:13px;flex:none}
   .quiet{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--paper);text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:5px}
   .quiet:hover{border-color:var(--accent);color:var(--accent)}
-  .prac{margin:0;padding-top:16px;border-top:1px solid var(--rule);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);line-height:1.85}
-  .prac span{display:block}
-  .prac span::before{content:"·";color:var(--accent);margin:0 .55em}
   @media (min-width:900px){
     .hero{padding-top:clamp(46px,5vw,70px)}
     .hero-body{grid-template-columns:1.02fr .98fr;gap:clamp(44px,6vw,84px);align-items:stretch}
+    .hero-right{align-content:end}
   }
 
   /* ---------- stats band ---------- */
@@ -264,10 +259,6 @@
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap hero-in">
-      <div class="hero-top">
-        <span class="lbl">Portfolio</span>
-        <span class="rt">Remote across time zones</span>
-      </div>
       <h1>
         <span class="line"><span>Heba</span></span>
         <span class="line"><span>ElSheikh</span></span>
@@ -284,8 +275,7 @@
           </div>
         </div>
         <div class="hero-right">
-          <p class="lede">7+ years of combined professional experience across recruitment and HR operations, administration and coordination, customer service and accounting, about five of them in accounting from 2013 to 2018. Currently HR manager for a business unit at Mosla Pioneers, and a full-stack .NET trainee with the Digital Egypt Pioneers Initiative.</p>
-          <p class="prac"><span>Recruitment &amp; HR</span> <span>Accounting &amp; reporting</span> <span>C# &amp; SQL Server</span></p>
+          <p class="lede">7+ years in recruitment, HR operations and accounting, now building in C# and SQL&nbsp;Server. Remote across time zones.</p>
         </div>
       </div>
     </div>
