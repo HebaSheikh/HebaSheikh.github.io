@@ -67,7 +67,7 @@
 
   /* ---------- bar ---------- */
   .bar{position:sticky;top:0;z-index:40;background:rgba(8,15,28,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule-soft)}
-  .bar-in{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:16px 0}
+  .bar-in{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:16px clamp(20px,5vw,52px)}
   .mark{font-size:15px;font-weight:700;letter-spacing:.01em;text-decoration:none;white-space:nowrap}
   .mark span{color:var(--accent)}
   .bar nav{display:none}
