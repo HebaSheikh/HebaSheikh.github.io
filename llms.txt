@@ -22,12 +22,30 @@
 ## Pages
 
 - [Home](https://hebasheikh.github.io/): profile, experience, selected work, what she does, contact.
+- [Notes index](https://hebasheikh.github.io/notes/): eleven short method pages on payroll, reconciliation and hiring in Egypt.
 - [CV (PDF)](https://hebasheikh.github.io/cv/Heba_Elsheikh_CV_General.pdf)
 - [Payroll engine demo](https://hebasheikh.github.io/payroll-engine/): Egyptian payroll rules in C#, with payslip calculation.
 - [Financial analytics demo](https://hebasheikh.github.io/financial-analytics/): ratios, twelve-month cash-flow forecast, investment-readiness score.
 - [ARMS demo](https://hebasheikh.github.io/ARMS/): recruitment pipeline, funnel conversion, time-to-fill and retention.
 - [E-commerce API demo](https://hebasheikh.github.io/ecommerce-api/): .NET 8 REST API with a React storefront.
 - [Digital transformation case study](https://hebasheikh.github.io/work/digital-transformation/): the architecture, the order flow step by step, before and after, and the trade-off behind each decision. A design exercise with illustrative figures, not a client system.
+
+## Notes (methods, in her own words)
+
+- [Payroll reconciliation in Egypt](https://hebasheikh.github.io/notes/payroll-reconciliation-egypt/): Five checks before a run leaves the building: headcount, gross to net, statutory bases, ledger totals, the bank file.
+- [Egyptian payroll tax calculation](https://hebasheikh.github.io/notes/egyptian-payroll-tax-calculation/): Building the taxable base, applying the brackets in order, and proving the payslip line by recomputation.
+- [Gross to net salary in Egypt](https://hebasheikh.github.io/notes/gross-to-net-salary-egypt/): The bridge from gross to net, the employer cost that never shows on a payslip, and the three errors behind most complaints.
+- [Social insurance in Egyptian payroll](https://hebasheikh.github.io/notes/social-insurance-egypt-payroll/): The insurable wage, the floor and ceiling, and the four checks that make the monthly return tie out.
+- [Month-end reconciliation checklist](https://hebasheikh.github.io/notes/month-end-reconciliation-checklist/): The order to close in, what a finished reconciliation contains, and why most month-end problems are cut-off problems.
+- [Bank reconciliation: the item list that clears](https://hebasheikh.github.io/notes/bank-reconciliation-egypt/): Fixing both sides at one moment, the exception list with ages and owners, and proving the bridge.
+- [Recruitment pipeline metrics](https://hebasheikh.github.io/notes/recruitment-pipeline-metrics/): The five hiring metrics worth keeping, and why stage dates have to be written when the stage moves.
+- [The HR reports a finance lead asks for](https://hebasheikh.github.io/notes/hr-reports-for-finance/): Four reports that tie to the ledger, and the three rules that make them survive scrutiny.
+
+بالعربي:
+
+- [مرتبات ومطابقات مصر](https://hebasheikh.github.io/ar/mrtbat-w-mtabqat-misr/): خمس خطوات قبل ما المرتبات تخرج من البنك، وسجل الفروق اللي بيفسّر كل فرق.
+- [حساب الضريبة على المرتبات في مصر](https://hebasheikh.github.io/ar/payroll-tax-egypt/): تكوين الوعاء، وتطبيق الشرائح، وإزاي تراجع بند الضريبة على الإيصال.
+- [مطابقات البنوك](https://hebasheikh.github.io/ar/mtabqat-albonook/): قائمة الاستثناءات بأعمارها ومسؤوليها، وإثبات الجسر بين الرصيدين.
 
 ## Elsewhere
 

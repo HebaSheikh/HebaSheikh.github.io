@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Egyptian payroll tax calculation: building the base and applying the brackets</title>
+<meta name="description" content="How monthly payroll tax is calculated in Egypt: building the taxable base, applying the progressive brackets in force, and proving the payslip line by recomputation.">
+<meta name="author" content="Heba ElSheikh">
+<link rel="canonical" href="https://hebasheikh.github.io/notes/egyptian-payroll-tax-calculation">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Egyptian payroll tax calculation: building the base and applying the brackets">
+<meta property="og:description" content="How monthly payroll tax is calculated in Egypt: building the taxable base, applying the progressive brackets in force, and proving the payslip line by recomputation.">
+<meta property="og:url" content="https://hebasheikh.github.io/notes/egyptian-payroll-tax-calculation">
+<meta property="og:site_name" content="Heba ElSheikh">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#080f1c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080f1c'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%236fe3cf' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Egyptian payroll tax calculation: building the base and applying the brackets",
+   "description": "How monthly payroll tax is calculated in Egypt: building the taxable base, applying the progressive brackets in force, and proving the payslip line by recomputation.",
+   "inLanguage": "en",
+   "datePublished": "2027-01-02",
+   "dateModified": "2027-01-02",
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://hebasheikh.github.io/notes/egyptian-payroll-tax-calculation"
+   },
+   "author": {
+    "@id": "https://hebasheikh.github.io/#person"
+   },
+   "publisher": {
+    "@id": "https://hebasheikh.github.io/#person"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Egyptian payroll tax calculation"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Heba ElSheikh",
+     "item": "https://hebasheikh.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Notes",
+     "item": "https://hebasheikh.github.io/notes/egyptian-payroll-tax-calculation"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-in">
+    <a class="mark" href="/">Heba ElSheikh<span>.</span></a>
+    <nav aria-label="Sections">
+      <a href="/notes/">Notes</a>
+      <a href="/">Home</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="crumb"><a href="/">Heba ElSheikh</a> / <a href="/notes/">Notes</a></p>
+    <article>
+      <h1>Egyptian payroll tax calculation</h1>
+
+<p class="lede">The tax on an Egyptian payslip is not one percentage. It is a base, a set of brackets applied in order, and a set of rules that decide what enters the base at all. Almost every payroll tax error I have seen was not an arithmetic error. It was a base error.</p>
+
+<h2>Step one: build the taxable base</h2>
+<p>Start with what the employee is paid this month, then decide what is taxable. Basic salary, taxable allowances and bonuses go in. Whether a particular allowance is exempt depends on what it is for, not on how large it is, and on the law in force for the year. This is the step where payroll and audit most often disagree, and it is the step worth documenting: for each allowance, one line saying why it is in or out.</p>
+
+<h2>Step two: apply the brackets in order</h2>
+<p>Egyptian income tax on salaries is progressive, which means each slice of the taxable base is taxed at its own rate, not the whole base at the top rate. Calculate slice by slice and keep the working next to the result, so a reader can check the arithmetic without re-deriving the logic. A single total with no slices behind it is a number nobody can audit.</p>
+
+<h2>Step three: remember it is an instalment, not a final tax</h2>
+<p>Monthly withholding is an instalment against an annual liability. That assumption holds while the employee's salary is flat for twelve months. It breaks the moment someone joins mid-year, receives a bonus, or gets an increment in July. Keep a year-to-date taxable total per employee, and treat a change in salary as a change to the remaining months, not as a new starting point.</p>
+
+<h2>Step four: reconcile the payslip line</h2>
+<ol class="steps">
+<li><b>Recompute the base</b>from the contract, the attendance file and this month's additions, and compare with the base the payroll system used.</li>
+<li><b>Recompute the brackets</b>on that base, in slices, and compare with the deduction on the payslip.</li>
+<li><b>Explain the difference</b>in one line per employee. Where the difference is caused by a year-to-date adjustment, say so; that is a legitimate reason, not an error.</li>
+<li><b>Keep the dated table</b>you calculated with, attached to the payroll file. When the law changes, the file shows which year's rules produced which payslip.</li>
+</ol>
+
+<h2>Why this page does not print a rate table</h2>
+<p>Rates, brackets and exemptions change by law, and a page quoting last year's numbers is worse than a page with no numbers at all: it looks authoritative and it is wrong. The method above survives the changes. The figures have to be taken from the law in force for the year you are calculating, and confirmed with an accountant or the tax authority before a run is paid.</p>
+
+<h2>Where this comes from in my work</h2>
+<p>Payroll records and payslip checks sat on my side of the table in HR operations, after about five years in accounting on reconciliation, ledger checks and month-end reporting. I built the Egyptian calculation — overtime, absence, insurance and progressive tax — into a working engine as a public demo so the arithmetic is visible: <a href="https://hebasheikh.github.io/payroll-engine/">the payroll engine</a>. The brackets are inputs in that demo, deliberately, because they belong to the year rather than to the method.</p>
+
+    </article>
+    <div class="next">
+      <span class="lab" style="display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px">Read next</span>
+      <ul>
+<li><a class="k" href="/notes/payroll-reconciliation-egypt/">Payroll reconciliation in Egypt</a><span class="d">how the calculated payslip is proved against the ledger and the bank</span></li>
+<li><a class="k" href="/notes/social-insurance-egypt-payroll/">Social insurance in Egyptian payroll</a><span class="d">the deduction that is not a tax, and why it is checked separately</span></li>
+<li><a class="k" href="/notes/gross-to-net-salary-egypt/">Gross to net salary in Egypt</a><span class="d">the full bridge from the offer letter to the amount received</span></li>
+      </ul>
+    </div>
+  </div>
+</main>
+<footer><div class="f"><span>© 2027 Heba ElSheikh · Payroll records, reconciliation and hiring operations in Egypt. Arabic and English, remote.</span><span><a href="mailto:hebaelsheikh32@gmail.com">hebaelsheikh32@gmail.com</a> · <a href="/">hebasheikh.github.io</a></span></div></footer>
+</body>
+</html>

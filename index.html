@@ -304,6 +304,12 @@
   .faq{margin:0}
   .faq dt{font-weight:700;margin:14px 0 4px}
   .faq dd{margin:0;color:var(--dim)}
+  .note-grid{display:grid;gap:14px;margin-top:24px}
+  @media (min-width:760px){.note-grid{grid-template-columns:1fr 1fr}}
+  .note-grid a{display:block;border:1px solid var(--rule-soft);padding:15px 17px;text-decoration:none;border-radius:2px;transition:border-color .3s var(--ease)}
+  .note-grid a:hover{border-color:rgba(111,227,207,.42)}
+  .note-grid b{display:block;font-size:14.5px;margin-bottom:4px;color:var(--paper);font-weight:600;letter-spacing:0}
+  .note-grid span{font-size:13px;color:var(--muted);line-height:1.55;display:block}
 </style>
 <script type="application/ld+json">
 {
@@ -446,6 +452,7 @@
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#work">Work</a>
+      <a href="/notes/">Notes</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="bar-cv" href="/cv/Heba_Elsheikh_CV_General.pdf" download>CV (PDF) ↓</a>
@@ -803,6 +810,28 @@
           <h3>.NET and data</h3>
           <p>C#, ASP.NET Core, SQL Server, Entity Framework Core, REST APIs, Git. Administration and coordination: records and document control, reporting cycles, email and calendar management.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="notes">
+    <div class="wrap">
+      <div class="sec-head" data-r><h2>Notes</h2><span class="tail" aria-hidden="true"></span></div>
+      <p data-r style="color:var(--dim);max-width:62ch">Short pages on how the work is actually done, written from runs I have done: payroll in Egypt, reconciliation and month-end, hiring records and the reports that come out of them. Each one is a method with the checks that catch the usual errors.</p>
+      <div class="note-grid">
+        <a data-r href="/notes/payroll-reconciliation-egypt/"><b>Payroll reconciliation in Egypt</b><span>Five checks before a run leaves the building: headcount, gross to net, statutory bases, ledger totals, the bank file.</span></a>
+        <a data-r href="/notes/egyptian-payroll-tax-calculation/"><b>Egyptian payroll tax calculation</b><span>Building the taxable base, applying the brackets in order, and proving the payslip line by recomputation.</span></a>
+        <a data-r href="/notes/gross-to-net-salary-egypt/"><b>Gross to net salary in Egypt</b><span>The bridge from gross to net, the employer cost that never shows on a payslip, and the three errors behind most complaints.</span></a>
+        <a data-r href="/notes/social-insurance-egypt-payroll/"><b>Social insurance in Egyptian payroll</b><span>The insurable wage, the floor and ceiling, and the four checks that make the monthly return tie out.</span></a>
+        <a data-r href="/notes/month-end-reconciliation-checklist/"><b>Month-end reconciliation checklist</b><span>The order to close in, what a finished reconciliation contains, and why most month-end problems are cut-off problems.</span></a>
+        <a data-r href="/notes/bank-reconciliation-egypt/"><b>Bank reconciliation: the item list that clears</b><span>Fixing both sides at one moment, the exception list with ages and owners, and proving the bridge.</span></a>
+        <a data-r href="/notes/recruitment-pipeline-metrics/"><b>Recruitment pipeline metrics</b><span>The five hiring metrics worth keeping, and why stage dates have to be written when the stage moves.</span></a>
+        <a data-r href="/notes/hr-reports-for-finance/"><b>The HR reports a finance lead asks for</b><span>Four reports that tie to the ledger, and the three rules that make them survive scrutiny.</span></a>
+      </div>
+      <div class="note-grid" style="margin-top:22px">
+        <a data-r href="/ar/mrtbat-w-mtabqat-misr/" lang="ar" dir="rtl"><b>مرتبات ومطابقات مصر</b><span>خمس خطوات قبل ما المرتبات تخرج من البنك، وسجل الفروق اللي بيفسّر كل فرق.</span></a>
+        <a data-r href="/ar/payroll-tax-egypt/" lang="ar" dir="rtl"><b>حساب الضريبة على المرتبات في مصر</b><span>تكوين الوعاء، وتطبيق الشرائح، وإزاي تراجع بند الضريبة على الإيصال.</span></a>
+        <a data-r href="/ar/mtabqat-albonook/" lang="ar" dir="rtl"><b>مطابقات البنوك</b><span>قائمة الاستثناءات بأعمارها ومسؤوليها، وإثبات الجسر بين الرصيدين.</span></a>
       </div>
     </div>
   </section>

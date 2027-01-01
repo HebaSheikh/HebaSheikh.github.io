@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank reconciliation: the item list that clears</title>
+<meta name="description" content="How a bank reconciliation is actually built: fixing both sides at one moment, the exception list with ages and owners, posting the adjustments, and proving the bridge.">
+<meta name="author" content="Heba ElSheikh">
+<link rel="canonical" href="https://hebasheikh.github.io/notes/bank-reconciliation-egypt">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bank reconciliation: the item list that clears">
+<meta property="og:description" content="How a bank reconciliation is actually built: fixing both sides at one moment, the exception list with ages and owners, posting the adjustments, and proving the bridge.">
+<meta property="og:url" content="https://hebasheikh.github.io/notes/bank-reconciliation-egypt">
+<meta property="og:site_name" content="Heba ElSheikh">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#080f1c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080f1c'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%236fe3cf' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Bank reconciliation: the item list that clears",
+   "description": "How a bank reconciliation is actually built: fixing both sides at one moment, the exception list with ages and owners, posting the adjustments, and proving the bridge.",
+   "inLanguage": "en",
+   "datePublished": "2027-01-02",
+   "dateModified": "2027-01-02",
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://hebasheikh.github.io/notes/bank-reconciliation-egypt"
+   },
+   "author": {
+    "@id": "https://hebasheikh.github.io/#person"
+   },
+   "publisher": {
+    "@id": "https://hebasheikh.github.io/#person"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Bank reconciliation"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Heba ElSheikh",
+     "item": "https://hebasheikh.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Notes",
+     "item": "https://hebasheikh.github.io/notes/bank-reconciliation-egypt"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="bar">
+  <div class="bar-in">
+    <a class="mark" href="/">Heba ElSheikh<span>.</span></a>
+    <nav aria-label="Sections">
+      <a href="/notes/">Notes</a>
+      <a href="/">Home</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="crumb"><a href="/">Heba ElSheikh</a> / <a href="/notes/">Notes</a></p>
+    <article>
+      <h1>Bank reconciliation</h1>
+
+<p class="lede">A bank reconciliation is not a report that says the balances agree. It is a list of the items that explain why they did not, each with a document and an owner. The statement total and the ledger total are the last line, not the first.</p>
+
+<h2>The method</h2>
+<ol class="steps">
+<li><b>Fix both sides at the same moment</b>The statement as downloaded, with its date, and the ledger extract with the same date. Reconciling a statement from the 30th against a ledger pulled on the 3rd guarantees differences that are not real.</li>
+<li><b>Match what matches</b>Receipts and payments in date order, then by amount. Most lines should clear here; anything that does not clear is now an exception rather than a difference.</li>
+<li><b>Build the exception list</b>Unpresented cheques, deposits in transit, bank charges and interest not yet booked, standing orders, direct debits, returned items, and anything the bank posted to the wrong account. Each line gets a reference and an age.</li>
+<li><b>Post the adjustments the ledger is missing</b>Charges, interest, fees and direct debits are usually known and simply not recorded. Posting them is part of the reconciliation, not a later task.</li>
+<li><b>Prove the bridge</b>Statement balance, plus or minus each exception category, equals the ledger balance. If it does not, the exception list is incomplete, and the missing item is usually a duplicate entry on one side.</li>
+</ol>
+
+<h2>What the exception list has to carry</h2>
+<ul>
+<li>Date, amount, reference, and the counterparty.</li>
+<li>Age in days, so a three-month-old unpresented cheque is visible rather than buried.</li>
+<li>An owner, because an item nobody owns is an item that never clears.</li>
+<li>An action: chase, post, write off, or escalate.</li>
+</ul>
+
+<h2>The two failure modes I see most</h2>
+<p>The first is a reconciliation that balances because a suspense line was used to absorb the difference. It looks finished and it hides everything. The second is an aged list that is never worked, so the same unpresented cheque appears every month for a year and everyone stops reading it.</p>
+
+<h2>Where this comes from in my work</h2>
+<p>Five years of accounting, 2013 to 2018, on bank and supplier reconciliation, ledger checks and month-end reporting, with a 99.8% reconciliation accuracy record across five annual audits. The Arabic version of this page is at <a href="/ar/mtabqat-albonook/">مطابقات البنوك</a>.</p>
+
+    </article>
+    <div class="next">
+      <span class="lab" style="display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px">Read next</span>
+      <ul>
+<li><a class="k" href="/notes/month-end-reconciliation-checklist/">Month-end reconciliation checklist</a><span class="d">where this sits in the close</span></li>
+<li><a class="k" href="/notes/payroll-reconciliation-egypt/">Payroll reconciliation in Egypt</a><span class="d">the same discipline applied to payroll</span></li>
+<li><a class="k" href="/ar/mtabqat-albonook/">مطابقات البنوك</a><span class="d">the Arabic version of this page</span></li>
+      </ul>
+    </div>
+  </div>
+</main>
+<footer><div class="f"><span>© 2027 Heba ElSheikh · Payroll records, reconciliation and hiring operations in Egypt. Arabic and English, remote.</span><span><a href="mailto:hebaelsheikh32@gmail.com">hebaelsheikh32@gmail.com</a> · <a href="/">hebasheikh.github.io</a></span></div></footer>
+</body>
+</html>
