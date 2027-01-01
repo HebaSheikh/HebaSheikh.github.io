@@ -27,7 +27,7 @@
 - [Financial analytics demo](https://hebasheikh.github.io/financial-analytics/): ratios, twelve-month cash-flow forecast, investment-readiness score.
 - [ARMS demo](https://hebasheikh.github.io/ARMS/): recruitment pipeline, funnel conversion, time-to-fill and retention.
 - [E-commerce API demo](https://hebasheikh.github.io/ecommerce-api/): .NET 8 REST API with a React storefront.
-- [Digital transformation case study](https://github.com/HebaSheikh/digital-transformation)
+- [Digital transformation case study](https://hebasheikh.github.io/work/digital-transformation/): the architecture, the order flow step by step, before and after, and the trade-off behind each decision. A design exercise with illustrative figures, not a client system.
 
 ## Elsewhere
 
