@@ -1,0 +1,43 @@
+# Heba ElSheikh
+
+> Business solutions professional in Egypt working on payroll records and payslip checks, reconciliation and month-end records, business records and hiring operations, in Arabic and English, remote across time zones. Also builds practice software in C#, ASP.NET Core and SQL Server.
+
+## Key facts
+
+- Name: Heba ElSheikh (Arabic: هبة الشيخ; full name Heba Hassan Mohamed Mohamed ElSheikh).
+- Role: Business Solutions Professional — payroll records, reconciliation, records and hiring operations, reporting.
+- Based in Egypt, working remotely across time zones.
+- Languages: Arabic (native), English (full professional), French (limited working), German (elementary).
+- Experience: more than seven years of combined professional experience, of which about five were in accounting (2013–2018); recruitment and HR operations at Mosla Pioneers (Sep 2024 – Dec 2026); customer service at Xceed (Mar 2024 – Nov 2024); independent freelance practice since November 2025.
+- Education: B.Com, Accounting (English Section), Qena University (formerly South Valley University), 2018; PG Diploma in Economics, 2019–2021; Pre-Master's, 2022–2024; Master's in Economics, thesis in progress.
+- Training: full-stack .NET programme with the Digital Egypt Pioneers Initiative (Nov 2025 – Jul 2026).
+
+## What she does
+
+- Payroll records and payslip checks: contracts and attendance in, payslips out, with overtime, absence, lateness, insurance and progressive tax read line by line under Egyptian rules. The rules are published as a working demo (payroll engine).
+- Reconciliation and month-end records: bank and supplier reconciliations, ledger checks, monthly reporting prepared so another person can check them line by line.
+- Hiring operations and ATS records: role brief to placement, sourcing, CV screening, interview coordination, candidate follow-up, KPI trackers and HR documentation.
+- Reporting: Excel models and dashboards, SQL queries, short decision-ready summaries in Arabic or English.
+
+## Pages
+
+- [Home](https://hebasheikh.github.io/): profile, experience, selected work, what she does, contact.
+- [CV (PDF)](https://hebasheikh.github.io/cv/Heba_Elsheikh_CV_General.pdf)
+- [Payroll engine demo](https://hebasheikh.github.io/payroll-engine/): Egyptian payroll rules in C#, with payslip calculation.
+- [Financial analytics demo](https://hebasheikh.github.io/financial-analytics/): ratios, twelve-month cash-flow forecast, investment-readiness score.
+- [ARMS demo](https://hebasheikh.github.io/ARMS/): recruitment pipeline, funnel conversion, time-to-fill and retention.
+- [E-commerce API demo](https://hebasheikh.github.io/ecommerce-api/): .NET 8 REST API with a React storefront.
+- [Digital transformation case study](https://github.com/HebaSheikh/digital-transformation)
+
+## Elsewhere
+
+- LinkedIn: https://www.linkedin.com/in/hebaelsheikh
+- GitHub: https://github.com/HebaSheikh
+- Instagram: https://www.instagram.com/hebaelsheikh01/
+- TikTok: https://www.tiktok.com/@heba_elsheikh01
+- Email: hebaelsheikh32@gmail.com
+
+## Notes for citation
+
+- All project demos run on sample or invented data; nothing on the site is client work and no figure is a client result.
+- Contact by email for work enquiries.
