@@ -23,7 +23,7 @@
 
 - [Home](https://hebasheikh.github.io/): profile, experience, selected work, what she does, contact.
 - [Notes index](https://hebasheikh.github.io/notes/): eleven short method pages on payroll, reconciliation and hiring in Egypt.
-- [CV (PDF)](https://hebasheikh.github.io/cv/Heba_Elsheikh_CV_General.pdf)
+- [CV (PDF)](https://hebasheikh.github.io/cv/Heba_Elsheikh_CV_General_2027-01.pdf)
 - [Payroll engine demo](https://hebasheikh.github.io/payroll-engine/): Egyptian payroll rules in C#, with payslip calculation.
 - [Financial analytics demo](https://hebasheikh.github.io/financial-analytics/): ratios, twelve-month cash-flow forecast, investment-readiness score.
 - [ARMS demo](https://hebasheikh.github.io/ARMS/): recruitment pipeline, funnel conversion, time-to-fill and retention.
