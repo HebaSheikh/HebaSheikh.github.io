@@ -1,10 +1,10 @@
-# Heba ElSheikh
+# Heba Elsheikh
 
 > Business solutions professional in Egypt working on payroll records and payslip checks, reconciliation and month-end records, business records and hiring operations, in Arabic and English, remote across time zones. Also builds practice software in C#, ASP.NET Core and SQL Server.
 
 ## Key facts
 
-- Name: Heba ElSheikh (Arabic: هبة الشيخ; full name Heba Hassan Mohamed Mohamed ElSheikh).
+- Name: Heba Elsheikh (also written Heba ElSheikh; Arabic: هبة الشيخ; full name Heba Hassan Mohamed Mohamed ElSheikh).
 - Role: Business Solutions Professional — payroll records, reconciliation, records and hiring operations, reporting.
 - Based in Egypt, working remotely across time zones.
 - Languages: Arabic (native), English (full professional), French (limited working), German (elementary).

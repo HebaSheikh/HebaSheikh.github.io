@@ -1,4 +1,4 @@
-# Heba ElSheikh — https://hebasheikh.github.io/
+# Heba Elsheikh — https://hebasheikh.github.io/
 # Search engines and AI assistants are welcome to read and cite this site.
 
 User-agent: *
